@@ -4,7 +4,7 @@ I got curious about [pyxel#647](https://github.com/kitao/pyxel/issues/647) and s
 
 Not a suggestion to change Pyxel. Just an experiment I did with Claude.
 
-**[Try the live demo](https://cemrehancavdar.github.io/pyxel-pocketpy/demo/)** (Pyxel's 06_click_game running on PocketPy, 1.1 MB WASM)
+**[Try the live demo](https://cemrehancavdar.github.io/pyxel-pocketpy/)** (Pyxel's 06_click_game running on PocketPy, 1.1 MB WASM)
 
 ## Size
 
@@ -83,7 +83,7 @@ The web side uses `pyxel-pocketpy.js`, which is `pyxel.js` with about 40 lines s
 
 About 1,200 lines of new code.
 
-The `demo/` directory has a pre-built WASM bundle with 06_click_game, served via GitHub Pages.
+The `docs/` directory has a pre-built WASM bundle with 06_click_game, served via GitHub Pages.
 
 ## Building
 
