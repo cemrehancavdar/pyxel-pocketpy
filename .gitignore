@@ -1,0 +1,12 @@
+*.o
+*.a
+target/
+dist/game.js
+dist/game.wasm
+dist/game.data
+dist/game.py
+dist/sprites.py
+pyxel/
+pocketpy/
+.DS_Store
+.rodney/

@@ -1,0 +1,30 @@
+[package]
+name = "pyxel-extern"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "C-FFI bindings for pyxel-core, designed for PocketPy integration"
+
+[lib]
+name = "pyxel_extern"
+crate-type = ["staticlib"]
+
+[dependencies]
+pyxel-core = { path = "../pyxel-core", default-features = false }
+
+[features]
+sdl2_dynamic = ["pyxel-core/sdl2_dynamic"]
+sdl2_static = ["pyxel-core/sdl2_static"]
+
+# Minimal: just draw + input + gameloop
+minimal = []
+
+# Standard: most games work (resource loading, images, noise)
+standard = [
+    "pyxel-core/resource_io",
+    "pyxel-core/image_codecs",
+    "pyxel-core/noise_gen",
+]
+
+# Full: everything pyxel supports
+full = ["pyxel-core/full"]
