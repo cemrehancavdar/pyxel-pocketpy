@@ -4,6 +4,8 @@ I got curious about [pyxel#647](https://github.com/kitao/pyxel/issues/647) and s
 
 Not a suggestion to change Pyxel. Just an experiment I did with Claude.
 
+**Update:** Kitao (Pyxel's author) already has an official PocketPy branch with all examples working: [kitao/pyxel@pocketpy](https://github.com/kitao/pyxel/tree/pocketpy). Go look at that instead.
+
 **[Try the live demo](https://cemrehancavdar.github.io/pyxel-pocketpy/)** (Pyxel's 06_click_game running on PocketPy, 1.1 MB WASM)
 
 ## Size
